@@ -23,3 +23,5 @@ After testing, the project was deployed by uploading it to GitHub using Git for 
 
 Maintenance Phase:
 The maintenance phase involves future improvements such as adding reminders, deadlines, or a graphical interface.
+
+Note: The same system name, features, nomenclature and terminology were used consistently in both system design and implementation as instructed.
