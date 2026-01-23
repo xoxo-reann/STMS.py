@@ -1,6 +1,7 @@
  n [STMS.py](https://github.com/user-attachments/files/24774110/STMS.py)
 # STMS.py
 Student Task Management System (STMS) was developed using the SDLC.
+To fully develop the SDLC, it went through different phases such as:
 
 Planning Phase:
 The planning phase identified the problem of poor task organization among students and defined the goal of creating a simple task management system using Python.
